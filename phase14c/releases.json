@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "releases": [
+    {
+      "latest_version": "1.0.1",
+      "latest_build": 2,
+      "minimum_supported_version": "1.0.1",
+      "release_date": "2026-08-25T08:56:02.115901Z",
+      "release_notes": [
+        {
+          "title": "What's New",
+          "body": "# Nexus 1.0.1 development update test\n\n- Adds the controlled macOS development updater fixture.\n- Verifies streamed download progress and SHA-256 artifact validation.\n- Preserves the existing Nexus account, App Lock, cache, and pending local state.\n\nThis is an ad-hoc development build for a private local test. It is not a\nDeveloper ID-signed, notarized, Sparkle, App Store, or public distribution\nrelease.\n"
+        }
+      ],
+      "platform": "macos",
+      "architecture": "arm64",
+      "channel": "stable",
+      "distribution_url": "https://Suyogkamath01.github.io/nexus-updates/phase14c/",
+      "archive_url": "https://Suyogkamath01.github.io/nexus-updates/phase14c/Nexus-macos-development-1.0.1+2.zip",
+      "development_artifact": true,
+      "artifact_format": "nexus-macos-dev-zip-v1",
+      "archive_sha256": "82f4cc4dc6b21923448e244b130b5621d49d40abbf073ca7a376bd4a665628c8",
+      "archive_size_bytes": 22040429
+    }
+  ]
+}
