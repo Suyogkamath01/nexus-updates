@@ -5,7 +5,7 @@
       "latest_version": "1.0.1",
       "latest_build": 2,
       "minimum_supported_version": "1.0.0",
-      "release_date": "2026-08-25T08:56:02.115901Z",
+      "release_date": "2026-08-25T09:10:52.994497Z",
       "release_notes": [
         {
           "title": "What's New",
@@ -19,8 +19,8 @@
       "archive_url": "https://raw.githubusercontent.com/Suyogkamath01/nexus-updates/main/phase14c/Nexus-macos-development-1.0.1+2.zip",
       "development_artifact": true,
       "artifact_format": "nexus-macos-dev-zip-v1",
-      "archive_sha256": "82f4cc4dc6b21923448e244b130b5621d49d40abbf073ca7a376bd4a665628c8",
-      "archive_size_bytes": 22040429
+      "archive_sha256": "8ac18e433e89be61d92a0b864787255a303b0e8904668f13ec8a524d468e26a9",
+      "archive_size_bytes": 64245549
     }
   ]
 }
